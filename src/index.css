@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Lato:wght@300;400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #080202;
+  margin: 0;
+  -webkit-font-smoothing: antialiased; /* Makes text look crisp */
+  -moz-osx-font-smoothing: grayscale;
+}
